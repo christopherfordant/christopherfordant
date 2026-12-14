@@ -1,45 +1,49 @@
 <p align="center">
   <picture>
     <source srcset="assets/profile-cover-tech.png" type="image/png" />
-    <img src="assets/profile-cover-tech.png" alt="Christopher Fordant — Web, automatisation et IA. En recherche de formation POEI ou d’emploi." width="100%" />
+    <img src="assets/profile-cover-tech.png" alt="Christopher Fordant — Web, automatisation et IA. En recherche : POEI ou emploi." width="100%" />
   </picture>
 </p>
 
 <p align="center">
-  <strong>Je transforme des idées en projets web, en parcours utiles et en automatisations.</strong><br />
-  Mon fil conducteur : rendre les choses plus simples pour les personnes qui les utilisent.
+  <strong>Business Analyst junior · IA &amp; automatisation</strong><br />
+  Je cadre un besoin, je le spécifie, je le recette. Et je sais ce qu’il y a derrière une spécification, parce que j’en pilote la construction.
 </p>
 
 ## Mon portfolio
 
 **[Découvrir mon parcours et mes projets →](https://christopher-fordant-portfolio.netlify.app/)**
 
-[Voir directement GetYourMentor dans le portfolio →](https://christopher-fordant-portfolio.netlify.app/projets#getyourmentor)
-
 ## À la recherche de ma prochaine opportunité
 
-**Je recherche une formation POEI ou un emploi dans le développement web et l’automatisation.**
+**Je recherche un poste de Business Analyst / AMOA junior dans le bassin niortais, de préférence dans l’assurance, ou une formation POEI en analyse métier, développement web ou automatisation.**
 
-Mon objectif : rejoindre une équipe, renforcer mes compétences sur des projets concrets et contribuer à des outils utiles. Je suis ouvert aux échanges avec les recruteurs, les entreprises et les organismes de formation.
+Développeur web diplômé (titre RNCP niveau 5, 2022) et certifié Opquast, après onze ans de coordination d’équipe et de relation client dans la grande distribution.
 
-## Au croisement du produit et du développement
+## À la une
 
-| Concevoir | Construire | Connecter |
+### Business Analyst Studio
+
+Faut-il outiller la gestion des sinistres simples, et à quelle condition ? Un cas complet chez un assureur fictif : cadrage, BPMN, user stories, recommandation, recette et déploiement.
+
+[Ouvrir la démo](https://christopherfordant.github.io/business-analyst-studio/) · [Voir le dépôt](https://github.com/christopherfordant/business-analyst-studio)
+
+### Mutuelle des Deux Rives · gestion de sinistres
+
+Une application métier fictive, du cahier des charges à la recette automatisée : Java 21, Spring Boot, Angular, PostgreSQL, Selenium, Playwright et Jira.
+
+[Lire le dossier de recette](https://github.com/christopherfordant/sinistres-mutuelle/blob/main/docs/demo-qa.md) · [Voir le dépôt](https://github.com/christopherfordant/sinistres-mutuelle)
+
+### GetYourMentor
+
+Un projet de plateforme de coaching sportif : réservation, acceptation par le coach et paiement en mode test.
+
+[Découvrir le projet](https://christopher-fordant-portfolio.netlify.app/projets#getyourmentor) · [Lire le cadrage](https://github.com/christopherfordant/GetYourMentor)
+
+## Ma façon de travailler
+
+| Cadrer | Piloter | Vérifier |
 | :--- | :--- | :--- |
-| Clarifier un besoin, dessiner un parcours et définir un MVP cohérent. | Explorer le développement web à travers des projets concrets. | Imaginer des automatisations pour fluidifier le travail et les données. |
+| Besoins, règles métier, parcours, limites et critères d’acceptation. | Des agents IA écrivent le code ; je fixe les objectifs et je tranche les décisions. | Recette, tests, anomalies et corrections. Rien n’est fini sans preuve. |
 
-## À la une · GetYourMentor
-
-**Le bon coach. Le prochain cap.**
-
-Un projet de plateforme de coaching sportif individuel : aider les sportifs à trouver leur coach et simplifier l’activité des professionnels.
-
-Mon portfolio présente le travail réalisé sur GetYourMentor et précise les démonstrations et leurs limites. Ce dépôt GitHub rassemble le cadrage produit, les spécifications et des éléments d’architecture.
-
-**[Découvrir GetYourMentor dans mon portfolio →](https://christopher-fordant-portfolio.netlify.app/projets#getyourmentor)**
-
-[Consulter la documentation GitHub](https://github.com/christopherfordant/GetYourMentor)
-
----
-
-<p align="center"><strong>Partir d’un besoin. Donner forme à une idée. Avancer par étapes.</strong></p>
+Ce sont des projets personnels, réalisés avec l’assistance de l’IA. Chaque étude de cas précise mon rôle, les preuves et les limites.
